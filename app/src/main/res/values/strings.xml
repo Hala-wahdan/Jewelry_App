@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Jewelry Store</string>
+    <string name="search_hint">Search jewelry...</string>
+
+    <string-array name="jewelry_items">
+        <item>Gold - 24K (Investment, Price: $75/g)</item>
+        <item>Gold - 21K (Jewelry, Price: $65/g)</item>
+        <item>Gold - 18K (Jewelry, Price: $55/g)</item>
+        <item>Silver - Sterling 925 (Jewelry, Price: $1.2/g)</item>
+        <item>Diamond - 1 Carat (Luxury, Price: $5000)</item>
+        <item>Diamond - 0.5 Carat (Brilliant, Price: $2500)</item>
+    </string-array>
+</resources>
